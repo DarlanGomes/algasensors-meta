@@ -1,0 +1,12 @@
+[submodule "microservices/algasensors-device-management"]
+	path = microservices/algasensors-device-management
+	url = https://github.com/DarlanGomes/algasensors-device-management.git
+	branch = main
+[submodule "microservices/algasensors-temperature-monitoring"]
+	path = microservices/algasensors-temperature-monitoring
+	url = https://github.com/DarlanGomes/algasensors-temperature-monitoring.git
+	branch = main
+[submodule "microservices/algasensors-temperature-processing"]
+	path = microservices/algasensors-temperature-processing
+	url = https://github.com/DarlanGomes/algasensors-temperature-processing.git
+	branch = main
